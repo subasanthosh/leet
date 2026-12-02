@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/subasanthosh/leet/tree/master/0011-container-with-most-water) |
 | [0040-combination-sum-ii](https://github.com/subasanthosh/leet/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/subasanthosh/leet/tree/master/0041-first-missing-positive) |
+| [0046-permutations](https://github.com/subasanthosh/leet/tree/master/0046-permutations) |
 | [0063-unique-paths-ii](https://github.com/subasanthosh/leet/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/subasanthosh/leet/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/subasanthosh/leet/tree/master/0075-sort-colors) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/subasanthosh/leet/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/subasanthosh/leet/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/subasanthosh/leet/tree/master/0046-permutations) |
 | [0980-unique-paths-iii](https://github.com/subasanthosh/leet/tree/master/0980-unique-paths-iii) |
 ## Dynamic Programming
 |  |
