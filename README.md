@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/subasanthosh/leet/tree/master/0621-task-scheduler) |
 | [0821-shortest-distance-to-a-character](https://github.com/subasanthosh/leet/tree/master/0821-shortest-distance-to-a-character) |
 | [0904-fruit-into-baskets](https://github.com/subasanthosh/leet/tree/master/0904-fruit-into-baskets) |
+| [0931-minimum-falling-path-sum](https://github.com/subasanthosh/leet/tree/master/0931-minimum-falling-path-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/subasanthosh/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [0980-unique-paths-iii](https://github.com/subasanthosh/leet/tree/master/0980-unique-paths-iii) |
 | [1004-max-consecutive-ones-iii](https://github.com/subasanthosh/leet/tree/master/1004-max-consecutive-ones-iii) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/subasanthosh/leet/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/subasanthosh/leet/tree/master/0064-minimum-path-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/subasanthosh/leet/tree/master/0931-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/subasanthosh/leet/tree/master/0980-unique-paths-iii) |
 | [1672-richest-customer-wealth](https://github.com/subasanthosh/leet/tree/master/1672-richest-customer-wealth) |
 ## Math
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/subasanthosh/leet/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/subasanthosh/leet/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/subasanthosh/leet/tree/master/0518-coin-change-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/subasanthosh/leet/tree/master/0931-minimum-falling-path-sum) |
 ## Memoization
 |  |
 | ------- |
