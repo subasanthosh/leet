@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/subasanthosh/leet/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/subasanthosh/leet/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/subasanthosh/leet/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/subasanthosh/leet/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/subasanthosh/leet/tree/master/0518-coin-change-ii) |
 | [0621-task-scheduler](https://github.com/subasanthosh/leet/tree/master/0621-task-scheduler) |
 | [0821-shortest-distance-to-a-character](https://github.com/subasanthosh/leet/tree/master/0821-shortest-distance-to-a-character) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/subasanthosh/leet/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/subasanthosh/leet/tree/master/0349-intersection-of-two-arrays) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/subasanthosh/leet/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/subasanthosh/leet/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/subasanthosh/leet/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/subasanthosh/leet/tree/master/0621-task-scheduler) |
 | [0904-fruit-into-baskets](https://github.com/subasanthosh/leet/tree/master/0904-fruit-into-baskets) |
@@ -277,4 +279,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/subasanthosh/leet/tree/master/0139-word-break) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/subasanthosh/leet/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/subasanthosh/leet/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
