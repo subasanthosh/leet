@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/subasanthosh/leet/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/subasanthosh/leet/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/subasanthosh/leet/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/subasanthosh/leet/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/subasanthosh/leet/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/subasanthosh/leet/tree/master/0189-rotate-array) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/subasanthosh/leet/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/subasanthosh/leet/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/subasanthosh/leet/tree/master/0349-intersection-of-two-arrays) |
 | [0981-time-based-key-value-store](https://github.com/subasanthosh/leet/tree/master/0981-time-based-key-value-store) |
@@ -290,4 +292,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/subasanthosh/leet/tree/master/0496-next-greater-element-i) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/subasanthosh/leet/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
