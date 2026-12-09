@@ -1,10 +1,12 @@
 class Solution:
     def mySqrt(self, x: int) -> int:
-        if x==0:
-            return 0
-        for i in range(x+1):
+        i,j = 0,x
+        while i<=j:
+            mid = (i+j)//2
 
-            if i*i==x:
-                return i
-            elif i*i>x:
-                return i-1
+            if mid*mid <= x:
+                i = mid+1
+            else:
+                j = mid-1
+
+        return j
