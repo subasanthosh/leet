@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/subasanthosh/leet/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/subasanthosh/leet/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/subasanthosh/leet/tree/master/0198-house-robber) |
+| [0216-combination-sum-iii](https://github.com/subasanthosh/leet/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/subasanthosh/leet/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/subasanthosh/leet/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/subasanthosh/leet/tree/master/0322-coin-change) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/subasanthosh/leet/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/subasanthosh/leet/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/subasanthosh/leet/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/subasanthosh/leet/tree/master/0216-combination-sum-iii) |
 | [0980-unique-paths-iii](https://github.com/subasanthosh/leet/tree/master/0980-unique-paths-iii) |
 ## Dynamic Programming
 |  |
