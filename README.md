@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/subasanthosh/leet/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/subasanthosh/leet/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/subasanthosh/leet/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/subasanthosh/leet/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/subasanthosh/leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/subasanthosh/leet/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/subasanthosh/leet/tree/master/0139-word-break) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/subasanthosh/leet/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/subasanthosh/leet/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/subasanthosh/leet/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/subasanthosh/leet/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/subasanthosh/leet/tree/master/0139-word-break) |
 | [0168-excel-sheet-column-title](https://github.com/subasanthosh/leet/tree/master/0168-excel-sheet-column-title) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/subasanthosh/leet/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/subasanthosh/leet/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/subasanthosh/leet/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/subasanthosh/leet/tree/master/0079-word-search) |
 | [0931-minimum-falling-path-sum](https://github.com/subasanthosh/leet/tree/master/0931-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/subasanthosh/leet/tree/master/0980-unique-paths-iii) |
 | [1672-richest-customer-wealth](https://github.com/subasanthosh/leet/tree/master/1672-richest-customer-wealth) |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/subasanthosh/leet/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/subasanthosh/leet/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/subasanthosh/leet/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/subasanthosh/leet/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/subasanthosh/leet/tree/master/0216-combination-sum-iii) |
 | [0980-unique-paths-iii](https://github.com/subasanthosh/leet/tree/master/0980-unique-paths-iii) |
 ## Dynamic Programming
@@ -302,4 +306,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/subasanthosh/leet/tree/master/0069-sqrtx) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/subasanthosh/leet/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
